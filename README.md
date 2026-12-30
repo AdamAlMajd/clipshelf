@@ -145,6 +145,10 @@ npm run dist
 
 Bug reports and pull requests are welcome, especially from Windows and Linux testers. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [changelog](CHANGELOG.md).
 
+## Also by me
+
+[Prodi](https://github.com/AdamAlMajd/prodi): a free, open-source task workspace with tasks, notes, a focus timer and a light CRM.
+
 ## License
 
 [MIT](LICENSE) © 2026 [Adam AlMajd](https://www.linkedin.com/in/adamsliprofile/)
