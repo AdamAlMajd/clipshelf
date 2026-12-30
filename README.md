@@ -17,7 +17,7 @@
 
 **Clipshelf is a free, open-source clipboard manager.** It keeps a searchable history of what you copy, so you can get any of it back in seconds. It runs on macOS, Windows and Linux, works in every language including Arabic, and keeps your history on your own computer.
 
-Made with ❤️ by **[Adam AlMajd](https://www.linkedin.com/in/adamsliprofile/)** · Part of [Lil Insaan Initiative](https://lilinsaan.github.io/)
+Made with ❤️ by **[Adam AlMajd](https://www.linkedin.com/in/adamsliprofile/)** · Part of [Lil Insaan Initiative](https://github.com/LilInsaan)
 
 ## Download
 
