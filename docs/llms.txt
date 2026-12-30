@@ -18,3 +18,5 @@
 - [Source code and documentation](https://github.com/AdamAlMajd/clipshelf)
 - [Latest release](https://github.com/AdamAlMajd/clipshelf/releases/latest)
 - [Author](https://www.linkedin.com/in/adamsliprofile/)
+- [Questions and answers](https://adamalmajd.github.io/clipshelf/#faq)
+- [Prodi](https://adamalmajd.github.io/prodi/): a free, open-source task workspace by the same author

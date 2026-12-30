@@ -7,6 +7,10 @@
 <meta name="description" content="Clipshelf is a free, open-source clipboard manager with searchable copy history for Mac, Windows and Linux. Private, local and works in every language.">
 <meta name="author" content="Adam AlMajd">
 <meta name="color-scheme" content="light dark">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="text/plain" title="Summary for AI assistants" href="llms.txt">
 <link rel="canonical" href="https://adamalmajd.github.io/clipshelf/">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
@@ -22,22 +26,128 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Clipshelf",
-  "description": "Free, open-source clipboard manager that keeps a searchable history of what you copy on macOS, Windows and Linux.",
-  "url": "https://adamalmajd.github.io/clipshelf/",
-  "image": "https://adamalmajd.github.io/clipshelf/og.jpg",
-  "screenshot": "https://adamalmajd.github.io/clipshelf/search.png",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "macOS 14 or later, Windows 10 or later (beta), Linux (beta)",
-  "softwareVersion": "1.0.0",
-  "downloadUrl": "https://github.com/AdamAlMajd/clipshelf/releases/latest",
-  "license": "https://github.com/AdamAlMajd/clipshelf/blob/main/LICENSE",
-  "isAccessibleForFree": true,
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Person", "name": "Adam AlMajd", "url": "https://www.linkedin.com/in/adamsliprofile/" },
-  "sameAs": "https://github.com/AdamAlMajd/clipshelf"
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Clipshelf",
+   "description": "Free, open-source clipboard manager that keeps a searchable history of what you copy on macOS, Windows and Linux.",
+   "url": "https://adamalmajd.github.io/clipshelf/",
+   "image": "https://adamalmajd.github.io/clipshelf/og.jpg",
+   "screenshot": "https://adamalmajd.github.io/clipshelf/search.png",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "macOS 14 or later, Windows 10 or later (beta), Linux (beta)",
+   "softwareVersion": "1.0.0",
+   "downloadUrl": "https://github.com/AdamAlMajd/clipshelf/releases/latest",
+   "license": "https://github.com/AdamAlMajd/clipshelf/blob/main/LICENSE",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://adamalmajd.github.io/clipshelf/#author"
+   },
+   "sameAs": [
+    "https://github.com/AdamAlMajd/clipshelf"
+   ],
+   "@id": "https://adamalmajd.github.io/clipshelf/#app"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://adamalmajd.github.io/clipshelf/#author",
+   "name": "Adam AlMajd",
+   "url": "https://www.linkedin.com/in/adamsliprofile/",
+   "sameAs": [
+    "https://www.linkedin.com/in/adamsliprofile/",
+    "https://github.com/AdamAlMajd"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://adamalmajd.github.io/clipshelf/#site",
+   "name": "Clipshelf",
+   "url": "https://adamalmajd.github.io/clipshelf/",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://adamalmajd.github.io/clipshelf/#author"
+   },
+   "about": {
+    "@id": "https://adamalmajd.github.io/clipshelf/#app"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://adamalmajd.github.io/clipshelf/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Clipshelf?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Clipshelf is a free, open-source clipboard manager for macOS, Windows and Linux. It keeps a searchable history of what you copy so you can paste any earlier item again."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I see my clipboard history on a Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Install Clipshelf, then click its menu bar icon or press Shift+Command+V. Items copied while Clipshelf is running are listed, newest first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Clipshelf free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It is open source under the MIT licence, with no paid version and no ads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Clipshelf save my passwords?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It skips copies that a password manager marks as private (tested on Mac and Linux, not yet on Windows). A password you highlight and copy from a note or web page is saved like any other text, so pause recording first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my clipboard history sent anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It is stored only on your computer. It is not encrypted, and your user account can read it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work with Arabic and other right-to-left languages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Arabic and Hebrew display right to left, and search works in any language."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many items can it remember?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Up to 9,999. You choose the number in Preferences."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there one clipboard manager for both Mac and Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Clipshelf runs on Mac, Windows and Linux with the same search window. The Mac version is stable. Windows and Linux are in beta."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <style>
@@ -103,7 +213,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:28px 0 44px;colo
 <p class="note">Version 1.0.0 · macOS 14 or newer · <a href="#install">Your system warns the first time: here is how to open it</a></p>
 <picture>
 <source srcset="search-dark.png" media="(prefers-color-scheme: dark)">
-<img class="shot" src="search.png" width="1120" height="960" alt="Clipshelf search window showing recent clipboard items in English, Arabic, Japanese, Chinese and Hebrew">
+<img class="shot" fetchpriority="high" src="search.png" width="1120" height="960" alt="Clipshelf search window showing recent clipboard items in English, Arabic, Japanese, Chinese and Hebrew">
 </picture>
 </div>
 
@@ -161,6 +271,7 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:28px 0 44px;colo
 <details><summary>Is my clipboard history sent anywhere?</summary><p>No. It is stored only on your computer. It is not encrypted, and your user account can read it.</p></details>
 <details><summary>Does it work with Arabic and other right-to-left languages?</summary><p>Yes. Arabic and Hebrew display right to left, and search works in any language.</p></details>
 <details><summary>How many items can it remember?</summary><p>Up to 9,999. You choose the number in Preferences.</p></details>
+<details><summary>Is there one clipboard manager for both Mac and Windows?</summary><p>Yes. Clipshelf runs on Mac, Windows and Linux with the same search window. The Mac version is stable. Windows and Linux are in beta.</p></details>
 </section>
 </main>
 <footer>
