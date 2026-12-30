@@ -3,13 +3,13 @@
 <h1 align="center">Clipshelf: free clipboard manager for Mac, Windows and Linux</h1>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/AdamAlMajd/clipshelf?color=2f7cf6&label=release" alt="Latest release"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/LilInsaan/clipshelf?color=2f7cf6&label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-2f7cf6" alt="macOS, Windows, Linux">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2f7cf6" alt="MIT license"></a>
 </p>
 
 <p align="center">
-  <a href="https://adamalmajd.github.io/clipshelf/"><b>Website</b></a> ·
+  <a href="https://lilinsaan.github.io/clipshelf/"><b>Website</b></a> ·
   <a href="../../releases/latest"><b>Download</b></a> ·
   <a href="#faq"><b>FAQ</b></a> ·
   <a href="../../issues/new/choose"><b>Report a bug</b></a>
@@ -17,15 +17,15 @@
 
 **Clipshelf is a free, open-source clipboard manager.** It keeps a searchable history of what you copy, so you can get any of it back in seconds. It runs on macOS, Windows and Linux, works in every language including Arabic, and keeps your history on your own computer.
 
-Made with ❤️ by **[Adam AlMajd](https://www.linkedin.com/in/adamsliprofile/)** · Part of [Lil Insaan Initiative](https://adamalmajd.github.io/)
+Made with ❤️ by **[Adam AlMajd](https://www.linkedin.com/in/adamsliprofile/)** · Part of [Lil Insaan Initiative](https://lilinsaan.github.io/)
 
 ## Download
 
 | System | Download | Status |
 | --- | --- | --- |
-| macOS 14+ (Apple silicon and Intel) | [Clipshelf-1.0.0.zip](https://github.com/AdamAlMajd/clipshelf/releases/latest/download/Clipshelf-1.0.0.zip) | Stable |
-| Windows 10+ (64-bit) | [Clipshelf-Setup-1.0.0.exe](https://github.com/AdamAlMajd/clipshelf/releases/latest/download/Clipshelf-Setup-1.0.0.exe) | Beta: not yet tested on a real PC |
-| Linux (64-bit) | [AppImage](https://github.com/AdamAlMajd/clipshelf/releases/latest/download/Clipshelf-1.0.0-linux-x86_64.AppImage) or [tar.gz](https://github.com/AdamAlMajd/clipshelf/releases/latest/download/Clipshelf-1.0.0-linux-x64.tar.gz) | Beta: tested only in a container |
+| macOS 14+ (Apple silicon and Intel) | [Clipshelf-1.0.0.zip](https://github.com/LilInsaan/clipshelf/releases/latest/download/Clipshelf-1.0.0.zip) | Stable |
+| Windows 10+ (64-bit) | [Clipshelf-Setup-1.0.0.exe](https://github.com/LilInsaan/clipshelf/releases/latest/download/Clipshelf-Setup-1.0.0.exe) | Beta: not yet tested on a real PC |
+| Linux (64-bit) | [AppImage](https://github.com/LilInsaan/clipshelf/releases/latest/download/Clipshelf-1.0.0-linux-x86_64.AppImage) or [tar.gz](https://github.com/LilInsaan/clipshelf/releases/latest/download/Clipshelf-1.0.0-linux-x64.tar.gz) | Beta: tested only in a container |
 
 The apps are not signed with a paid certificate, so your system warns the first time. See the install steps below.
 
@@ -147,7 +147,7 @@ Bug reports and pull requests are welcome, especially from Windows and Linux tes
 
 ## Also by me
 
-[Prodi](https://github.com/AdamAlMajd/prodi): a free, open-source task workspace with tasks, notes, a focus timer and a light CRM.
+[Prodi](https://github.com/LilInsaan/prodi): a free, open-source task workspace with tasks, notes, a focus timer and a light CRM.
 
 ## License
 

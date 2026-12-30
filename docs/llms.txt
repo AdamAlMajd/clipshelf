@@ -14,9 +14,9 @@
 
 ## Links
 
-- [Website and downloads](https://adamalmajd.github.io/clipshelf/)
-- [Source code and documentation](https://github.com/AdamAlMajd/clipshelf)
-- [Latest release](https://github.com/AdamAlMajd/clipshelf/releases/latest)
+- [Website and downloads](https://lilinsaan.github.io/clipshelf/)
+- [Source code and documentation](https://github.com/LilInsaan/clipshelf)
+- [Latest release](https://github.com/LilInsaan/clipshelf/releases/latest)
 - [Author](https://www.linkedin.com/in/adamsliprofile/)
-- [Questions and answers](https://adamalmajd.github.io/clipshelf/#faq)
-- [Prodi](https://adamalmajd.github.io/prodi/): a free, open-source task workspace by the same author
+- [Questions and answers](https://lilinsaan.github.io/clipshelf/#faq)
+- [Prodi](https://lilinsaan.github.io/prodi/): a free, open-source task workspace by the same author
