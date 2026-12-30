@@ -1,0 +1,31 @@
+{
+  "name": "clipshelf",
+  "productName": "Clipshelf",
+  "version": "1.0.0",
+  "description": "Clipboard history in the system tray",
+  "homepage": "https://www.linkedin.com/in/adamsliprofile/",
+  "author": "Adam AlMajd",
+  "license": "MIT",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/store.test.js",
+    "dist": "electron-builder --win nsis --linux AppImage tar.gz --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "dev.clipshelf.app",
+    "copyright": "© 2026 Adam AlMajd",
+    "files": ["src/**", "assets/**"],
+    "electronLanguages": ["en-US"],
+    "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
+    "publish": null,
+    "win": { "icon": "assets/icon.png" },
+    "nsis": { "artifactName": "${productName}-Setup-${version}.exe", "deleteAppDataOnUninstall": false },
+    "linux": { "icon": "assets/icon.png", "category": "Utility", "executableName": "clipshelf" }
+  }
+}

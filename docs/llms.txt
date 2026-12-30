@@ -1,0 +1,20 @@
+# Clipshelf
+
+> Clipshelf is a free, open-source (MIT) clipboard manager for macOS, Windows and Linux. It keeps a searchable history of what you copy, stored only on your computer. Made with ❤️ by [Adam AlMajd](https://www.linkedin.com/in/adamsliprofile/), part of Lil Insaan Initiative.
+
+## Facts
+
+- Version 1.0.0. macOS 14+ (Apple silicon and Intel) is stable. Windows 10+ and Linux (64-bit) are beta; the Windows build has not been tested on a real PC.
+- Keeps up to 9,999 clippings: text, rich text and images, plus copied files on macOS.
+- Search window shortcut: Shift+Command+V on macOS, Ctrl+Shift+V on Windows and Linux.
+- Displays right-to-left languages (Arabic, Hebrew), Chinese, Japanese and emoji.
+- Copies that a password manager marks as private are not saved (tested on macOS and Linux). Other copied text is saved, unencrypted.
+- No account, ads or tracking. Clipboard history is never uploaded.
+- Not signed with a paid developer certificate, so the operating system warns on first launch.
+
+## Links
+
+- [Website and downloads](https://adamalmajd.github.io/clipshelf/)
+- [Source code and documentation](https://github.com/AdamAlMajd/clipshelf)
+- [Latest release](https://github.com/AdamAlMajd/clipshelf/releases/latest)
+- [Author](https://www.linkedin.com/in/adamsliprofile/)

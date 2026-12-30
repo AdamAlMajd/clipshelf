@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:"><title>Clipshelf Preferences</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav role="tablist">
+  <button role="tab" data-tab="general" aria-selected="true">General</button>
+  <button role="tab" data-tab="clips" aria-selected="false">Clips Management</button>
+  <button role="tab" data-tab="about" aria-selected="false">About</button>
+</nav>
+<section id="general">
+  <label class="field"><span>Remember</span><input id="remember" type="number" min="1" max="9999"><span>clippings</span></label>
+  <label class="field"><span>Display</span><input id="display" type="number" min="1" max="9999"><span>clippings</span></label>
+  <label class="field"><input id="atLogin" type="checkbox">Start Clipshelf at system startup</label>
+  <label class="field"><input id="recording" type="checkbox">Record clipboard history</label>
+  <div class="field"><span>Search shortcut</span><span id="taken" class="soft" hidden>Already in use</span><button id="shortcut"></button><button id="noShortcut" aria-label="Remove shortcut">✕</button></div>
+</section>
+<section id="clips" hidden>
+  <input id="query" type="search" dir="auto" placeholder="Search clippings" aria-label="Search clippings">
+  <ul id="list" class="list clips" role="listbox" aria-multiselectable="true" aria-label="Clippings" tabindex="0"></ul>
+  <div class="field"><label class="field"><input id="confirmDelete" type="checkbox">Confirm before deleting</label><span></span>
+    <button id="clearAll">Delete All History…</button><button id="remove">Delete</button></div>
+</section>
+<section id="about" class="about" hidden>
+  <img src="../../assets/icon.png" width="128" height="128" alt="">
+  <h1>Clipshelf</h1>
+  <div id="version" class="soft"></div>
+  <div class="soft">Your history stays on this computer. No network access.</div>
+  <button id="showFolder">Show Data Folder</button>
+  <div>Made with ❤️ by <a id="linkedin" href="#">Adam AlMajd</a></div>
+  <div class="soft">Part of Lil Insaan Initiative</div>
+</section>
+<script src="rows.js"></script><script src="preferences.js"></script>
+</body>
+</html>
